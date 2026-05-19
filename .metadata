@@ -1,0 +1,19 @@
+# This file tracks properties of this Flutter project.
+# Used by Flutter tool to assess capabilities and perform upgrades etc.
+#
+# This file should be version controlled.
+
+version:
+  revision: "dec2ee5c1f"
+  channel: "stable"
+
+project_type: app
+
+migration:
+  platforms:
+    - platform: android
+      in_progress: false
+    - platform: ios
+      in_progress: false
+    - platform: web
+      in_progress: false

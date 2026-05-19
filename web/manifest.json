@@ -1,0 +1,11 @@
+{
+    "name": "汉字转拼音",
+    "short_name": "拼音转换",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#E53935",
+    "description": "汉字转拼音应用",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}

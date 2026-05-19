@@ -1,0 +1,11 @@
+*.iml
+*.lock
+*.log
+.dart_tool/
+.idea/
+.packages
+build/
+.pub/
+pubspec.lock
+android/local.properties
+.DS_Store
